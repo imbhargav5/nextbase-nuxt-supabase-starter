@@ -35,7 +35,7 @@ import AppBackToLogin from '~/components/AppBackToLogin.vue';
     title: 'Forgot Password | supaAuth'
   })
   const email = ref('')
-  const client = useSupabaseAuthClient()
+  const client = useSupabaseClient()
   const loading = ref(false)
   const authSuccess = ref('')
   const authError = ref('')
