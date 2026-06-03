@@ -67,7 +67,7 @@
   const authError = ref('')
   const email = ref('')
   const password = ref('')
-  const client = useSupabaseAuthClient()
+  const client = useSupabaseClient()
   
   watchEffect(async () => {
     if (user.value) {

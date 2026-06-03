@@ -58,7 +58,7 @@ import { Button } from '@/components/ui/button'
 import HomeBlackBgButton from '@/components/Home/BlackBgButton.vue';
 import HomeBlackOutlineButton from '@/components/Home/BlackOutlineButton.vue';
 
-const client = useSupabaseAuthClient()
+const client = useSupabaseClient()
 const user = useSupabaseUser()
 const loading = ref(false)
 
